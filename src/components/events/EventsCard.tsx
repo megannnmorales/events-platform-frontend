@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router";
 import EventsText from "./EventsText";
 
-interface EventsCardProps {
+export interface EventsCardProps {
   id: number;
   title: string;
   description: string;
